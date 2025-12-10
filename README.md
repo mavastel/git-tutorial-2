@@ -38,6 +38,11 @@ Her projenin ayrı bir origini(reposu) olduğu için proje başına bu komutu 1 
 
 >git remote add origin <URL>
 
+origini değiştirmek için, üstteki kodun "add" komutunu "set-url" olarak değiştirmek yeterlidir.
+
+add => ilk kez eklemek için
+set-url => sonradan update etmek için
+
 
 push => yereldeki dosyaların ve versiyonların uzağa (buluta. remot'a) gönderilmesini temsil eder.
 
